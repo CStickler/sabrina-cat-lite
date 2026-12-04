@@ -6,7 +6,7 @@
     {
       "name": "sabrina-cat-lite",
       "source": "./",
-      "description": "Sabrina, a mischievous black cat. Type /sabrina to see what she is up to, or /sabrina pet to pet her."
+      "description": "Sabrina, a mischievous black cat drawn in ASCII, with a /sabrina command and an optional output style."
     }
   ]
 }

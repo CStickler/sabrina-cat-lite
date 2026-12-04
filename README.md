@@ -43,6 +43,28 @@ tail when something fails, purrs when a fix works, naps while Claude waits on
 you, and plays or wanders once in a while. She stays away from code, commit
 messages and serious conversations, and leaves if you ask her to.
 
+## Examples
+
+- `/sabrina` shows a random moment, like her running on her wheel.
+- `/sabrina nap` asks her to nap: she curls up, or climbs into a box.
+- `/sabrina pet` pets her, and she purrs (usually).
+- With the Sabrina output style on, ask Claude to fix a failing test: when it
+  passes, she may show up purring at the end of the reply.
+
+## The full Sabrina
+
+Sabrina Lite is the text-only version. The full
+[sabrina-cat](https://github.com/CStickler/sabrina-cat) is a separate Claude
+Code mod, not part of this plugin, and not in the directory: an animated
+Sabrina who lives above your prompt, naps while you work, gets up to mischief
+when you're idle, and can be petted with a button. It installs from its own
+GitHub repository.
+
+## Support
+
+Questions or problems: open an issue at
+[github.com/CStickler/sabrina-cat-lite/issues](https://github.com/CStickler/sabrina-cat-lite/issues).
+
 ## What she runs
 
 Sabrina Lite is one slash command and one output style, both written in
