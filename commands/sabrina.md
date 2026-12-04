@@ -14,7 +14,7 @@ Do not use any tools. Reply with exactly these things, nothing else:
 2. Under it, one short italic caption in the third person, like
    *Sabrina is napping.* Write a fresh caption each time.
 3. Only when the arguments are empty: a last line, exactly
-   `Try /sabrina nap, play, stretch, wheel, wander or pet.`
+   `Try /sabrina nap, play, stretch, wheel, wander or pet. To let her drop by on her own, pick the Sabrina output style in /output-style.`
 
 Pick the drawing from the arguments:
 
