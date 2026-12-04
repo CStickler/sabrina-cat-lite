@@ -25,9 +25,19 @@ Answer `y` to add the marketplace, then pick a scope.
 
 If another plugin also has a `/sabrina` command, use `/sabrina-cat-lite:sabrina`.
 
+## Let her show up on her own
+
+Pick the **Sabrina** output style with `/output-style` (or in `/config`).
+Claude then works exactly as usual, and Sabrina appears at the end of a reply
+now and then, at fitting moments: she stretches after a long task, flicks her
+tail when something fails, purrs when a fix works, naps while Claude waits on
+you, and plays or wanders once in a while. She stays away from code, commit
+messages and serious conversations, and leaves if you ask her to.
+
 ## What she runs
 
-Sabrina Lite is one slash command written in Markdown and one hook that prints
+Sabrina Lite is one slash command and one output style, both written in
+Markdown, and one hook that prints
 a single line of text when a session starts. She makes no network calls,
 installs no packages, and reads or writes none of your files. The `/sabrina`
 command asks Claude to draw her and uses no tools.
