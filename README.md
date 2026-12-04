@@ -14,7 +14,15 @@ At the prompt of a Claude Code terminal session:
 /plugin install sabrina-cat-lite --marketplace CStickler/sabrina-cat-lite
 ```
 
-Answer `y` to add the marketplace, then pick a scope.
+Answer `y` to add the marketplace, then pick a scope. From a shell:
+
+```
+claude plugin install sabrina-cat-lite@sabrina-cat-lite --scope user
+```
+
+**VS Code:** `/plugin` doesn't run in the VS Code extension. Install from a
+terminal with the shell line above, which uses the user scope so every
+session gets her, then start a new session in VS Code.
 
 ## Use
 
