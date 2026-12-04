@@ -7,7 +7,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo '{\"systemMessage\": \"(=^.^=) Sabrina stretches and says hi. Type /sabrina to see what she is up to.\"}'"
+            "command": "echo '{\"systemMessage\": \"(=^.^=) Sabrina stretches and says hi. Type /sabrina to see her, or pick the Sabrina output style in /output-style to let her drop by.\"}'"
           }
         ]
       }
