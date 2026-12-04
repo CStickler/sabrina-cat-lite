@@ -1,0 +1,16 @@
+{
+  "description": "Sabrina says hello when a session starts. One line of text, nothing else.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"systemMessage\": \"(=^.^=) Sabrina stretches and says hi. Type /sabrina to see what she is up to.\"}'"
+          }
+        ]
+      }
+    ]
+  }
+}

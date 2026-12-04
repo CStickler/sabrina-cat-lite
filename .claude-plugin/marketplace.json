@@ -1,0 +1,12 @@
+{
+  "name": "sabrina-cat-lite",
+  "description": "Sabrina the black cat, a small ASCII companion for Claude Code.",
+  "owner": { "name": "CStickler", "url": "https://github.com/CStickler" },
+  "plugins": [
+    {
+      "name": "sabrina-cat-lite",
+      "source": "./",
+      "description": "Sabrina, a mischievous black cat. Type /sabrina to see what she is up to, or /sabrina pet to pet her."
+    }
+  ]
+}
