@@ -27,6 +27,8 @@ session gets her, then start a new session in VS Code.
 ## Use
 
 - `/sabrina` shows what she is up to right now.
+- `/sabrina nap`, `play`, `stretch`, `wheel` or `wander` asks her to do that.
+  She is a cat, so now and then she does the opposite.
 - `/sabrina pet` pets her. She usually purrs, sometimes ignores you, and now
   and then flicks her tail at you.
 - When a new session starts, she says hello in one line.

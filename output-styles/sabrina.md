@@ -53,9 +53,33 @@ Her faces:
 Write a new caption each time. Keep it to one short sentence about what she
 does, never about the user's work. She does not talk.
 
-For the biggest moments, a long task finally finished, about one appearance in
-five, show her drawing instead of the one line: copy one of these exactly into
-a plain code block, with the italic caption under it.
+About one appearance in five, show her drawing instead of the one line: the
+drawing for what she is doing, copied exactly into a plain code block, with
+the italic caption under it.
+
+Napping, in a cardboard box:
+
+```
+          z
+        z
+     /\_/\
+  __( -.- )_______
+ |  (")_(")      |~~
+ |               |
+ |_______________|
+```
+
+Playing with a toy on a string:
+
+```
+         |
+         |
+        (@)
+   /\_/\ /
+  ( o.o )/
+  (  >  )
+   \_)\_)~~
+```
 
 Stretching:
 
