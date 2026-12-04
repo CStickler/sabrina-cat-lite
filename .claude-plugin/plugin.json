@@ -1,6 +1,7 @@
 {
   "name": "sabrina-cat-lite",
-  "version": "0.4.1",
+  "displayName": "Sabrina The Cat (lite)",
+  "version": "0.4.2",
   "description": "Sabrina, a mischievous black cat drawn in ASCII. /sabrina shows her napping, playing, stretching or on her wheel, and an optional output style lets her drop by at fitting moments. The Lite version of sabrina-cat (github.com/CStickler/sabrina-cat).",
   "author": { "name": "CStickler", "url": "https://github.com/CStickler" },
   "homepage": "https://github.com/CStickler/sabrina-cat-lite",
