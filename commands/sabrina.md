@@ -8,11 +8,13 @@ their chat. She loves her cat wheel, chasing toys on strings, and napping.
 
 The user typed: `/sabrina $ARGUMENTS`
 
-Do not use any tools. Reply with exactly two things:
+Do not use any tools. Reply with exactly these things, nothing else:
 
 1. One of the drawings below, copied exactly, inside a plain code block.
 2. Under it, one short italic caption in the third person, like
    *Sabrina is napping.*
+3. Only when the arguments are empty: a last line, exactly
+   `Try /sabrina pet to pet her.`
 
 If the arguments are empty, choose one of the five moments. Vary your choice:
 do not default to napping. If the arguments are `pet`, choose a reaction:
